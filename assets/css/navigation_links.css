@@ -1,0 +1,17 @@
+.navigation_links {
+    position: absolute;
+    top: 25px;
+    left: 38%;
+    display: flex;
+    margin: 0 auto;
+    flex-direction: row;
+    gap: 10px 100px;
+}
+
+.navigation_link {
+    color: var(--taupe);
+    border-bottom: var(--taupe);
+    font-weight: bold;
+    font-size: 28px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

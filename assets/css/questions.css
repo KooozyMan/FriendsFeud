@@ -1,0 +1,61 @@
+.question {
+    position: absolute;
+    background-color: var(--taupe);
+    color: var(--ivory);
+    font-weight: bold;
+    font-size: 32px;
+    border: var(--umber) 1px solid;
+    padding: 10px 50px;
+    /* z-index: -1; */
+}
+
+.question:hover {
+    cursor: pointer;
+}
+
+.off {
+    background-color: var(--black);
+    color: var(--taupe);
+}
+
+#q1 {
+    top: 30px;
+    left: -149px;
+    border-right: 0px;
+    border-radius: 60px 0 0 60px;
+}
+
+#q2 {
+    top: 30px;
+    right: -149px;
+    border-left: 0px;
+    border-radius: 0 60px 60px 0;
+}
+
+#q3 {
+    top: 114px;
+    left: -149px;
+    border-right: 0px;
+    border-radius: 60px 0 0 60px;
+}
+
+#q4 {
+    top: 114px;
+    right: -149px;
+    border-left: 0px;
+    border-radius: 0 60px 60px 0;
+}
+
+#q5 {
+    top: 198px;
+    left: -149px;
+    border-right: 0px;
+    border-radius: 60px 0 0 60px;
+}
+
+#q6 {
+    top: 198px;
+    right: -149px;
+    border-left: 0px;
+    border-radius: 0 60px 60px 0;
+}

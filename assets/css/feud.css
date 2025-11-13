@@ -1,0 +1,168 @@
+body {
+    background: radial-gradient(circle at center, #002a5e 0%, #000d1f 100%);
+    font-family: 'Orbitron', sans-serif;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    overflow-x: hidden;
+}
+
+.score {
+    font-size: 60px;
+    font-weight: bold;
+    color: #00baff;
+    text-shadow: 0 0 20px #00baff, 0 0 40px #00baff;
+    background: radial-gradient(circle at center, #003b80 0%, #001a3c 100%);
+    border: 4px solid #00baff;
+    border-radius: 12px;
+    padding: 10px 20px;
+    width: 120px;
+    margin: 0 auto 40px auto;
+    box-shadow: 0 0 25px #00baff inset, 0 0 10px #002a5e;
+}
+
+/* answers board container */
+.answers-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    height: 436px;
+    flex-wrap: wrap;
+}
+
+/* each answer row */
+.answer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    max-width: 600px;
+    background: linear-gradient(180deg, #004a9f 0%, #002b6d 100%);
+    border: 3px solid #0066ff;
+    border-radius: 10px;
+    padding: 12px 20px;
+    box-shadow: inset 0 0 15px #00baff, 0 0 20px #001f4d;
+    color: #fff;
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 0 6px #00baff;
+    position: relative;
+}
+
+/* left side number box */
+.answer, .team {
+    background: radial-gradient(circle at center, #0057d8 0%, #002b6d 100%);
+    border: 3px solid #00aaff;
+    border-radius: 6px;
+    /* width: 60px; */
+    min-width: 60px;
+    max-width: 250px;
+    height: 60px;
+    /* padding: 0 6px; */
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px #00baff inset;
+}
+
+/* right side score box */
+.answer-score {
+    background: radial-gradient(circle at center, #001f4d 0%, #000c1f 100%);
+    border: 2px solid #00baff;
+    border-radius: 6px;
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffd200;
+    text-shadow: 0 0 5px #ffd200, 0 0 15px #ffcc00;
+    box-shadow: inset 0 0 10px #003366;
+}
+
+/* optional glowing animation */
+@keyframes glow {
+    0%, 100% { box-shadow: 0 0 15px #00baff, inset 0 0 10px #00baff; }
+    50% { box-shadow: 0 0 25px #00baff, inset 0 0 15px #00baff; }
+}
+.answer-container.active {
+    animation: glow 1s infinite;
+}
+
+.teams {
+    margin: 80px 200px 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.team {
+    padding: 6px;
+}
+
+.pads {
+    padding: 0 6px;
+}
+
+.animate {
+    animation: scale 2s ease-in-out infinite alternate;
+}
+
+@keyframes scale {
+    from {transform: scale(1);}
+    to {transform: scale(1.15);}
+}
+
+.goodwidth {
+    width: fit-content;
+}
+
+.hidden-in-plain-sight {
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    width: 2440px;
+    height: 150px;
+    background: radial-gradient(circle at center, #0057d8 0%, #002b6d 100%);
+    border-top: 3px solid #00aaff;
+}
+
+.ehhh-hide {
+    z-index: -1;
+}
+
+.ehhh-show {
+    z-index: 5;
+}
+
+.ehhh {
+    position: absolute;
+    top: 30%;
+    left: 36%;
+}
+
+.ehhh2 {
+    left: 31%;
+}
+
+.ehhh3 {
+    left: 26%;
+}
+
+.inside-ehhh {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.smol {
+    height: 150px;
+    width: 180px;
+    animation: scale 1.5s ease;
+}
